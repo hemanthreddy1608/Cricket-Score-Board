@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Board",
+  "description": "Live cricket scoreboard with ball-by-ball scoring, match history, and detailed innings scorecards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

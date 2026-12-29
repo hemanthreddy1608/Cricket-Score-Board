@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Cricket Board</string>
+    <string name="tagline">Live ball-by-ball scoring &amp; innings scorecards</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_out">Sign out</string>
+    <string name="tab_matches">Matches</string>
+    <string name="tab_live">Live</string>
+    <string name="tab_stats">Stats</string>
+    <string name="new_match">New Match</string>
+    <string name="empty_matches_title">Pitch is ready</string>
+    <string name="empty_matches_subtitle">Start your first match to track runs, wickets, extras, and full innings scorecards.</string>
+    <string name="no_live_match_title">No active match</string>
+    <string name="no_live_match_subtitle">Create a new match or resume a live match from the Matches tab.</string>
+    <string name="share_scorecard">Share Scorecard</string>
+    <string name="cd_app_logo">Cricket Board emblem</string>
+    <string name="cd_stadium_hero">Floodlit cricket stadium at twilight</string>
+    <string name="cd_empty_matches">Cricket stumps and ball illustration</string>
+    <string name="cd_delete_match">Delete match</string>
+    <string name="cd_swap_strike">Swap strike</string>
+    <string name="cd_change_bowler">Change bowler</string>
+    <string name="cd_undo_ball">Undo last ball</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share">Share scorecard</string>
+</resources>

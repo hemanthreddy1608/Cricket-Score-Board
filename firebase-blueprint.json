@@ -1,0 +1,48 @@
+{
+  "entities": {
+    "CricketMatch": {
+      "title": "CricketMatch",
+      "description": "A cricket match scored live by the user, containing both innings scorecards, active crease state, and ball-by-ball history.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the match owner." },
+        "teamA": { "type": "string", "description": "Name of Team A (1-40 chars)." },
+        "teamB": { "type": "string", "description": "Name of Team B (1-40 chars)." },
+        "totalOvers": { "type": "integer", "description": "Scheduled overs per innings (1-50)." },
+        "playersPerTeam": { "type": "integer", "description": "Number of players per side (2-11)." },
+        "tossWinner": { "type": "string", "description": "Name of the team that won the toss." },
+        "tossDecision": { "type": "string", "enum": ["BAT", "BOWL"], "description": "Toss winner choice." },
+        "status": { "type": "string", "enum": ["LIVE", "COMPLETED"], "description": "Lifecycle status; COMPLETED locks further edits." },
+        "currentInnings": { "type": "integer", "description": "Active innings number (1 or 2)." },
+        "target": { "type": "integer", "description": "Target runs for the second innings (0 during 1st innings)." },
+        "resultText": { "type": "string", "description": "Computed match result summary." },
+        "firstInnings": { "type": "object", "description": "Full first innings state including runs, wickets, legalBalls, extras, batters, bowlers, fallOfWickets, and balls." },
+        "secondInnings": { "type": "object", "description": "Full second innings state (present when innings 2 begins)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp updated via FieldValue.serverTimestamp()." }
+      },
+      "required": [
+        "userId",
+        "teamA",
+        "teamB",
+        "totalOvers",
+        "playersPerTeam",
+        "tossWinner",
+        "tossDecision",
+        "status",
+        "currentInnings",
+        "target",
+        "resultText",
+        "firstInnings",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/matches/{matchId}": {
+      "schema": { "$ref": "#/entities/CricketMatch" },
+      "description": "User-owned cricket matches and live/completed scorecards."
+    }
+  }
+}
